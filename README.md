@@ -7,13 +7,30 @@
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.10` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 Hemnet Property Scraper will allow you to collect property listing data from Sweden's largest property marketplace.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `hemnet-se-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ### What data can I extract from Hemnet?
 
